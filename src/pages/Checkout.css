@@ -1,0 +1,41 @@
+.checkout-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.summary,
+.address {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.total {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.address input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.place-btn {
+  background: #f0c14b;
+  border: 1px solid #a88734;
+  padding: 10px;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+}

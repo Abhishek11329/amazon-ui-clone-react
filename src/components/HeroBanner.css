@@ -1,0 +1,17 @@
+.hero {
+  height: 260px;
+  background-image: url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 30px;
+}
+
+.hero-overlay {
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 40px;
+}
